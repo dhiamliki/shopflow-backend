@@ -24,7 +24,7 @@ public class Coupon {
     @Column(nullable = false)
     private CouponType type;
 
-    @Column(nullable = false)
+    @Column(name = "discount_value", nullable = false)
     private Double value;
 
     @Builder.Default
